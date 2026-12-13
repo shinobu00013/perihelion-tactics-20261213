@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PERIHELION — Gravity Tactics</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true"><span></span></div>
+      <div>
+        <h1>PERIHELION</h1>
+        <p>turn-based gravity tactics</p>
+      </div>
+    </div>
+    <div class="top-stats">
+      <div class="stat"><label>Mission</label><strong id="stat-mission">I · First Fall</strong></div>
+      <div class="stat"><label>Round</label><strong id="stat-round">1</strong></div>
+      <div class="stat"><label>Phase</label><strong id="stat-phase">Your move</strong></div>
+      <div class="stat objective"><label>Objective</label><strong id="stat-objective">Rout the Hollow Choir</strong></div>
+    </div>
+    <div class="top-actions">
+      <button id="btn-help" class="ghost" type="button">? How to play</button>
+      <button id="btn-sound" class="ghost" type="button">Sound: on</button>
+      <button id="btn-restart" class="ghost" type="button">Restart</button>
+    </div>
+  </header>
+
+  <main id="layout">
+    <aside id="queue-panel" aria-label="Turn order">
+      <h2>Turn order</h2>
+      <p class="panel-note">Fastest acts first.<br>Gravity pulls when the<br>queue empties.</p>
+      <ol id="queue"></ol>
+      <div class="legend">
+        <h3>Field legend</h3>
+        <ul>
+          <li><i class="sw move"></i> can move here</li>
+          <li><i class="sw strike"></i> can strike here</li>
+          <li><i class="sw pull"></i> gravity pull arrow</li>
+          <li><i class="sw grove"></i> grove · +2 defence</li>
+          <li><i class="sw high"></i> highland · +1 range</li>
+          <li><i class="sw forge"></i> starforge · heals 3</li>
+        </ul>
+      </div>
+    </aside>
+
+    <section id="board-wrap">
+      <canvas id="board" width="880" height="640" tabindex="0"
+        aria-label="Tactics board. Use arrow keys and Enter, or click a unit."></canvas>
+      <div id="banner" class="hidden" role="status"></div>
+      <div id="forecast" class="hidden"></div>
+    </section>
+
+    <aside id="side-panel">
+      <section id="unit-card" aria-live="polite"></section>
+      <section id="actions" aria-label="Actions"></section>
+      <section id="gravity-card">
+        <h2>Gravity forecast</h2>
+        <p id="gravity-text">Two wells bend the field. When the round ends, every unanchored unit slides one tile toward its nearest well. A blocked slide deals 2 collision damage.</p>
+        <div class="gravity-meter"><span id="gravity-fill"></span></div>
+        <p class="panel-note" id="gravity-count"></p>
+      </section>
+      <section id="log-panel">
+        <h2>Battle log</h2>
+        <ol id="log"></ol>
+      </section>
+    </aside>
+  </main>
+
+  <footer id="hintbar">
+    <span><kbd>Click</kbd> select / move / strike</span>
+    <span><kbd>W A S D</kbd> or <kbd>←↑↓→</kbd> cursor</span>
+    <span><kbd>Enter</kbd> confirm</span>
+    <span><kbd>Tab</kbd> next ready unit</span>
+    <span><kbd>1–5</kbd> actions</span>
+    <span><kbd>Space</kbd> wait</span>
+    <span><kbd>Esc</kbd> cancel</span>
+  </footer>
+</div>
+
+<div id="overlay" class="hidden" role="dialog" aria-modal="true"></div>
+
+<script src="game.js"></script>
+</body>
+</html>
