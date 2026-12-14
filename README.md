@@ -1,5 +1,9 @@
 # PERIHELION — turn-based gravity tactics
 
+[![make.fun · best-turn-based-tactics-game-20261213-1600](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/shinobu00013/perihelion-tactics-20261213/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/shinobu00013/perihelion-tactics-20261213/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+
 ![License: MIT](https://img.shields.io/badge/license-MIT-e8b34b)
 ![Genre: turn-based tactics](https://img.shields.io/badge/genre-turn--based%20tactics-9a6bff)
 ![Runs offline](https://img.shields.io/badge/runs-offline%20in%20browser-37d6c2)
